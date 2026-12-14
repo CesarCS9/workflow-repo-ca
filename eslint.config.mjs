@@ -13,7 +13,7 @@ export default [
       globals: { ...globals.browser },
     },
   },
-   {
+  {
     files: ["tailwind.config.js"],
     languageOptions: {
       sourceType: "commonjs",
