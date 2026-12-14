@@ -10,9 +10,14 @@
     "prepare": "husky"
   },
   "lint-staged": {
-  "*.js": ["prettier --write", "eslint --fix"],
-  "*.html": ["prettier --write"]
-},
+    "*.js": [
+      "prettier --write",
+      "eslint --fix"
+    ],
+    "*.html": [
+      "prettier --write"
+    ]
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
