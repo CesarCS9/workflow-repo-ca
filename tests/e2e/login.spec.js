@@ -13,7 +13,7 @@ test.describe("Login page", () => {
     await page.fill('input[name="password"]', password);
     await page.click('button[type="submit"]');
 
-    await expect(page).toHaveURL("/login/");
+    await expect(page).not.toHaveURL(/login/);
   });
 
   test("user see an error message with invalid credentials", async ({ page }) => {
