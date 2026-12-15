@@ -3,7 +3,7 @@ import globals from "globals";
 import prettier from "eslint-config-prettier";
 
 export default [
-  { ignores: ["node_modules/", "css/style.css"] },
+  { ignores: ["node_modules/", "css/style.css", "playwright-report/", "test-results/"] },
   js.configs.recommended,
   {
     files: ["**/*.js"],
@@ -34,6 +34,12 @@ export default [
         afterAll: "readonly",
         vi: "readonly",
       },
+    },
+  },
+  {
+    files: ["playwright.config.mjs", "vite.config.js", "tests/e2e/**/*.js"],
+    languageOptions: {
+      globals: { ...globals.node },
     },
   },
   prettier,
